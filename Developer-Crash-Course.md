@@ -13,7 +13,11 @@ If you run into trouble with the following instructions, consult [this very simi
 3. `gem install bundler` - Install [Bundler](http://bundler.io/) if you do not already have it.
 4. `bundle install` - Install dependencies.
 5. `bundle exec jekyll serve` - This will build the website and start a webserver, accessible at http://127.0.0.1:4000/.
-3. Create a PR with your changes.
+6. Make changes! If you don't know anything about Jekyll, read up on its [directory structure](https://jekyllrb.com/docs/structure/). The `bundle exec jekyll serve` command you ran in the previous step will automatically detect changes you make to files, but you will have to manually refresh your webbrowser to see the changes.
+
+## How to propose a change to the website
+
+1. Create a PR with your changes from above. You should probably get someone to approve your changes before you proceed on to the next section.
 
 ## How to deploy a change
 
