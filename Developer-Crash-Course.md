@@ -6,8 +6,13 @@ First, get familiar with Git, forks, and pull requests (PRs). Do you know the di
 
 ## How to propose a change to the website
 
+If you run into trouble with the following instructions, consult [this very similar GitHub documentation](https://help.github.com/articles/setting-up-your-github-pages-site-locally-with-jekyll/).
+
 1. Make a fork of the cubingusa/org repo if you have not already done so.
-2. >>>install ruby, gem install bundler, bundle install, how to jekyll<<<
+2. Install the appropriate version of Ruby. You can see which version of Ruby we use [in our travis configuration](https://github.com/cubingusa/org/blob/master/.travis.yml#L4).
+3. `gem install bundler` - Install [Bundler](http://bundler.io/) if you do not already have it.
+4. `bundle install` - Install dependencies.
+5. `bundle exec jekyll serve` - This will build the website and start a webserver, accessible at http://127.0.0.1:4000/.
 3. Create a PR with your changes.
 
 ## How to deploy a change
