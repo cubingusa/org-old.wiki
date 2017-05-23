@@ -18,6 +18,7 @@ If you run into trouble with the following instructions, consult [this very simi
 ## How to propose a change to the website
 
 1. Create a PR with your changes from above. You should probably get someone to approve your changes before you proceed on to the next section.
+  - Pro tip! Don't forget to run `script/test.sh` to run our tests before you create your PR.
 
 ## How to deploy a change
 
