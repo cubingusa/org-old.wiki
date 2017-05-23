@@ -21,4 +21,4 @@ If you run into trouble with the following instructions, consult [this very simi
 
 ## How to deploy a change
 
-1. Merge your PR. Travis [will take care of](https://github.com/cubingusa/org/blob/master/.travis.yml) automatically building and deploying your changes to the [`gh-pages` branch](https://github.com/cubingusa/org/tree/gh-pages).
+1. Merge your PR. Travis [will take care of](https://github.com/cubingusa/org/blob/master/.travis.yml) automatically building and deploying your changes to the [`gh-pages` branch](https://github.com/cubingusa/org/tree/gh-pages). Wait a few minutes, and see your changes live on https://cubingusa.github.io/org/! If something goes wrong, then something probably went wrong with our Travis build. Investigate [here](https://travis-ci.org/cubingusa/org).
