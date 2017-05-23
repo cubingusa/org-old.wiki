@@ -12,4 +12,4 @@ First, get familiar with Git, forks, and pull requests (PRs). Do you know the di
 
 ## How to deploy a change
 
-1. Merge your PR. [Travis](https://github.com/cubingusa/org/blob/master/.travis.yml) will take care of automatically building and deploying your changes to the [`gh-pages` branch](https://github.com/cubingusa/org/tree/gh-pages).
+1. Merge your PR. Travis [will take care of](https://github.com/cubingusa/org/blob/master/.travis.yml) automatically building and deploying your changes to the [`gh-pages` branch](https://github.com/cubingusa/org/tree/gh-pages).
